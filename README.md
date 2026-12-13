@@ -1,12 +1,12 @@
 # AIC ikinci beyin şablonu
 
-Bu repo AIC komandasının «ikinci beyin» iş düzənidir: qovluq quruluşu, qeyd şablonları və agentlərlə işləmə qaydaları. İçində heç kimin şəxsi qeydi yoxdur. Hər kəs öz kasasını özü doldurur.
+Bu repo AIC komandasının «ikinci beyin» iş düzənidir: qovluq quruluşu, qeyd şablonları və agentlərlə işləmə qaydaları. İçində heç kimin şəxsi qeydi yoxdur. Hər kəs öz beyin qovluğunu özü doldurur.
 
 Beyin aləti (AvenoxBeyin) bu repoda deyil. Onu rəsmi mənbədən quraşdır: [github.com/avenoxai/avenoxbeyin](https://github.com/avenoxai/avenoxbeyin), MIT lisenziyası.
 
 ## Quraşdırma
 
-1. **Kasa üçün boş qovluq seç**, məsələn `C:\Users\<sən>\Desktop\Beynim`. Bu qovluq başqa bir git reposunun içində olmasın.
+1. **Beyin qovluğu (vault) üçün boş qovluq seç**, məsələn `C:\Users\<sən>\Desktop\Beynim`. Bu qovluq başqa bir git reposunun içində olmasın.
 2. **Beyini quraşdır.** Claude Code-u həmin qovluqda aç və bunu yapışdır:
 
    ```text
@@ -15,10 +15,10 @@ Beyin aləti (AvenoxBeyin) bu repoda deyil. Onu rəsmi mənbədən quraşdır: [
    kaydedip yeni oturumda geri okuyarak birlikte doğrulayalım.
    ```
 
-   Və ya terminaldən: [SETUP-V3](https://github.com/avenoxai/avenoxbeyin/blob/main/SETUP-V3.md).
-3. **Bu repodakı qovluqları kasaya kopyala:** `00 Gələnlər` … `Şablonlar`, `03 Bilik`, `İkinci beyin.md`.
-4. **`AGENTS-elave.md`-nin mətnini** kasadakı `AGENTS.md`-nin sonuna əlavə et. Sonra `<ad>` və `<qovluq>` yerlərini öz məlumatınla doldur.
-5. **Claude Code-u kasada yenidən aç.** İlk söhbətdə özünü təqdim et: adın, nə ilə məşğul olursan, hansı layihələrin var. Beyin bunu öz `Core.md` faylına yazacaq.
+   Və ya terminaldan: [SETUP-V3](https://github.com/avenoxai/avenoxbeyin/blob/main/SETUP-V3.md).
+3. **Bu repodan beyin qovluğuna kopyala:** `00 Gələnlər`–`04 Mənbələr`, `Gündəlik`, `Şablonlar` qovluqlarını və `İkinci beyin.md` faylını.
+4. **`AGENTS-elave.md`-nin mətnini** beyin qovluğundakı `AGENTS.md`-nin sonuna əlavə et. Sonra `<...>` işarəli bütün sahələri öz məlumatınla doldur.
+5. **Claude Code-u beyin qovluğunda yenidən aç.** İlk söhbətdə özünü təqdim et: adın, nə ilə məşğul olursan, hansı layihələrin var. Beyin bunu öz `Core.md` faylına yazacaq.
 
 ## Nə harada
 
@@ -29,10 +29,10 @@ Beyin aləti (AvenoxBeyin) bu repoda deyil. Onu rəsmi mənbədən quraşdır: [
 | `02 Fikirlər` | işlənməmiş ideyalar |
 | `03 Bilik` | təkrar lazım olan qaydalar: dil, fakt yoxlama, agentlərlə iş |
 | `04 Mənbələr` | yoxlanmış mənbələr və sitatlar |
-| `Gündəlik` | günlük qeydlər (Obsidian «Daily note») |
+| `Gündəlik` | gündəlik qeydlər (Obsidian «Daily note») |
 | `Şablonlar` | yeni qeyd şablonları |
 
-Beyinin öz faylları (`🔮 850-Companion`, `receipts`, `daily`, `knowledge`, `.claude` və s.) şəxsidir və maşına bağlıdır. Onları bu repoya və ya başqa kasaya köçürmə.
+Beyinin öz faylları (`🔮 850-Companion`, `receipts`, `daily`, `knowledge`, `.claude` və s.) şəxsidir və maşına bağlıdır. Onları bu repoya və ya başqasının beyin qovluğuna köçürmə.
 
 ## Ortaq qaydalar
 

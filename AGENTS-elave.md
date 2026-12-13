@@ -1,9 +1,9 @@
-## Bu kasaya aid qaydalar (yerli)
+## Bu beyin qovluğuna aid qaydalar (yerli)
 
 - Dil: hər cavab və hər qeyd Azərbaycan dilindədir (təmiz, türkcə kalkasız; "Sİ" yox, "Aİ"). Yuxarıdakı blok türkcədir, amma yazı dili budur.
 - İstifadəçi: <ad>, <nə ilə məşğuldur>.
-- Kasanın öz quruluşu var və o qalır: `00 Gələnlər`, `01 Layihələr`, `02 Fikirlər`, `03 Bilik`, `04 Mənbələr`, `Gündəlik`, `Şablonlar`; ana səhifə `İkinci beyin.md`. Yeni qeyd uyğun qovluğa yazılır və ana səhifəyə link əlavə olunur.
-- Bu kasa git reposuna commit edilmir. Ortaq qaydalar `AIC-beyin-sablon` reposundadır.
+- Beyin qovluğunun öz quruluşu var və o qalır: `00 Gələnlər`, `01 Layihələr`, `02 Fikirlər`, `03 Bilik`, `04 Mənbələr`, `Gündəlik`, `Şablonlar`; ana səhifə `İkinci beyin.md`. Yeni qeyd uyğun qovluğa yazılır və ana səhifəyə link əlavə olunur.
+- Bu beyin qovluğu git reposuna commit edilmir. Ortaq qaydalar `AIC-beyin-sablon` reposundadır.
 
 ## Bütün işlər buradan başlayır
 
@@ -14,7 +14,7 @@ Hər sessiya bu qovluqda açılır ki, beyin (receipt, Last-Session, Threads, Ku
 | <layihə> | `<qovluq>` | `<oxunacaq fayl>` |
 
 Yeni layihə yaranırsa: qovluğunu bu cədvələ, qeydini `01 Layihələr/`-ə əlavə et və ana səhifəyə link qoy.
-Layihə qovluqlarındakı faylları kasaya kopyalama; burada yalnız qərar, vəziyyət və mənbə qeydləri qalır.
+Layihə qovluqlarındakı faylları beyin qovluğuna kopyalama; burada yalnız qərar, vəziyyət və mənbə qeydləri qalır.
 
 ## İş qaydaları
 

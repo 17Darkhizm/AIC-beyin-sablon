@@ -7,12 +7,12 @@ tags: [bilik, agentlər]
 Bir neçə modelin müxtəlif bucaqdan işləməsi və bir-birini tənqid etməsi zəif ideyanı və uydurma faktı süzür.
 
 ## Addımlar
-1. **Brif yaz:** vəziyyət, rədd edilən iş, dəyişməz qaydalar, faktlar, cavab forması. Hər agentə eyni brif verilir, bucağı fərqli olur.
-2. **Araşdırma və ya yazı:** Grok, Codex və Gemini Neon paralel işləyir, hər biri öz bucağından.
+1. **Brif yaz:** vəziyyət, əvvəl bəyənilməyən variantlar, dəyişməz qaydalar, faktlar, cavab forması. Hər agentə eyni brif verilir, amma hər agentin rolu fərqli olur.
+2. **Araşdırma və ya yazı:** Grok, Codex və Gemini Neon paralel işləyir, hər biri öz rolunda.
 3. **Münsif (Gemini Neon):** variantları oxuyur, ən yaxşı hissələri birləşdirir və nəyi niyə seçdiyini yazır.
 4. **Claude:** faktları ilkin mənbədən özü yoxlayır, materialı yığır, render edir.
-5. **Dil və məntiq yoxlaması (Gemini Neon):** təmiz dil, kalka, ikimənalılıq, faktla ziddiyyət. Qeydləri tətbiq et.
-6. Video hazırdırsa, **Gemini izləyir** (720p nüsxə): anlaşıqlıq, tələffüz, səs balansı, subtitr. Vacib iradları düzəlt.
+5. **Dil və məntiq yoxlaması (Gemini Neon):** təmiz dil, kalka, ikimənalılıq, faktla ziddiyyət. İradları düzəlt.
+6. Video hazırdırsa, **Gemini izləyir** (720p nüsxə): aydınlıq, tələffüz, səs balansı, subtitr. Vacib iradları düzəlt.
 7. Göndərməzdən əvvəl istifadəçiyə göstər.
 
 ## Əmrlər
