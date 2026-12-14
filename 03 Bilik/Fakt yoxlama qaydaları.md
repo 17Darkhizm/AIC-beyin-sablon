@@ -13,4 +13,4 @@ tags: [bilik, qayda]
 - **Tarixi yoxla.** Qanunun qüvvəyə minmə tarixini rəsmi mənbədən götür.
 - **Sitatı kəsəndə göstər.** Orta hissəni atanda "[…]" qoy.
 - **Xəbərin vaxtı:** xəbər postu üçün dərc vaxtını ilkin mənbədən yoxla və qeyd et.
-- **Bot üçün bağlı saytlar:** The Verge, openai.com, help.openai.com. Bunları brauzerlə aç.
+- **Bot üçün bağlı saytlar:** bəzi saytlar (məsələn, openai.com) agentin yükləməsinə icazə vermir. Bunları brauzerlə aç.
